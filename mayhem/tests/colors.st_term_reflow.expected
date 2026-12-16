@@ -1,0 +1,9 @@
+COLOR 1 #ff0000
+COLOR 1 (default)
+COLOR 259 #123456
+ICON icon
+|done|
+||
+CURSOR 4 0
+ATTR00 fg=259 bg=258 mode=1
+SEL d

@@ -1,0 +1,8 @@
+project: savantenvs/st-flexipatch
+target: st-term
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/st-term/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build/st_term @@
+    timeout: 5

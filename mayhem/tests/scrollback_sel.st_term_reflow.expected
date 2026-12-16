@@ -1,0 +1,8 @@
+|r4|
+|r5|
+|bottom|
+CURSOR 6 2
+ATTR00 fg=259 bg=258 mode=1
+SEL r3
+r4
+

@@ -1,0 +1,8 @@
+project: savantenvs/st-flexipatch
+target: st-term-reflow
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/st-term-reflow/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build/st_term_reflow @@
+    timeout: 5

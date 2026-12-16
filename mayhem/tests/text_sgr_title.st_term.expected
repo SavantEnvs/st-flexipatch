@@ -1,0 +1,12 @@
+TITLE mytitle
+BELL
+|hello|
+|red wor  ld|
+||
+||
+||
+||
+CURSOR 11 1
+ATTR00 fg=259 bg=258 mode=0
+SEL hello
+
